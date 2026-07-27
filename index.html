@@ -1,0 +1,722 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Personal Portfolio of an AI Engineer & Full-Stack Developer specializing in Autonomous Swarms, Deep Learning, MLOps, and High-Performance Systems.">
+    <meta name="keywords" content="AI Engineer, Full-Stack Developer, Machine Learning, Deep Learning, Portfolio, Vercel, JavaScript, Neural Networks">
+    <meta name="author" content="Alex Mercer">
+    <title>Alex Mercer | AI Engineer & Full-Stack Architect</title>
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;600;700&family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    
+    <!-- FontAwesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <!-- Stylesheet -->
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Interactive Background Canvas -->
+    <canvas id="neural-canvas"></canvas>
+
+    <!-- Header Navigation -->
+    <header id="navbar" class="navbar">
+        <div class="nav-container">
+            <a href="#hero" class="nav-brand">
+                <span class="brand-code">&lt;</span><span class="brand-name">Alex.AI</span><span class="brand-code">/&gt;</span>
+            </a>
+            
+            <nav class="nav-menu" id="nav-menu">
+                <a href="#about" class="nav-link"><i class="fa-solid fa-user"></i> Bio</a>
+                <a href="#skills" class="nav-link"><i class="fa-solid fa-code"></i> Skills</a>
+                <a href="#projects" class="nav-link"><i class="fa-solid fa-diagram-project"></i> Projects</a>
+                <a href="#roadmap" class="nav-link"><i class="fa-solid fa-compass"></i> Career Vision</a>
+                <a href="#playground" class="nav-link"><i class="fa-solid fa-microchip"></i> AI Playground</a>
+                <a href="#contact" class="nav-link btn-nav-cta"><i class="fa-solid fa-paper-plane"></i> Contact</a>
+            </nav>
+
+            <div class="nav-right">
+                <div class="status-pill">
+                    <span class="status-dot"></span>
+                    <span class="status-text">Available for AI Roles</span>
+                </div>
+                <button class="mobile-toggle" id="mobile-toggle" aria-label="Toggle navigation menu">
+                    <i class="fa-solid fa-bars"></i>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <!-- Hero Section -->
+        <section id="hero" class="hero-section">
+            <div class="hero-content">
+                <div class="hero-badge">
+                    <i class="fa-solid fa-atom"></i> AI Systems Architect & Full-Stack Specialist
+                </div>
+                <h1 class="hero-title">
+                    Hi, I'm <span class="text-gradient">Alex Mercer</span>
+                </h1>
+                <h2 class="hero-subtitle">
+                    Building <span id="typewriter" class="typewriter-text"></span><span class="cursor">|</span>
+                </h2>
+                <p class="hero-description">
+                    Passionate software engineer and artificial intelligence researcher focused on building autonomous LLM agents, high-throughput machine learning infrastructure, and delightful web experiences that push the boundaries of technology.
+                </p>
+                <div class="hero-actions">
+                    <a href="#projects" class="btn btn-primary">
+                        <span>Explore My Work</span>
+                        <i class="fa-solid fa-arrow-right"></i>
+                    </a>
+                    <a href="#roadmap" class="btn btn-secondary">
+                        <span>View AI Roadmap</span>
+                        <i class="fa-solid fa-compass"></i>
+                    </a>
+                    <a href="#playground" class="btn btn-accent">
+                        <span>Launch AI Demo</span>
+                        <i class="fa-solid fa-flask"></i>
+                    </a>
+                </div>
+
+                <div class="social-links-hero">
+                    <a href="https://github.com" target="_blank" aria-label="GitHub" class="social-icon"><i class="fa-brands fa-github"></i></a>
+                    <a href="https://linkedin.com" target="_blank" aria-label="LinkedIn" class="social-icon"><i class="fa-brands fa-linkedin-in"></i></a>
+                    <a href="https://huggingface.co" target="_blank" aria-label="Hugging Face" class="social-icon"><i class="fa-solid fa-brain"></i></a>
+                    <a href="https://twitter.com" target="_blank" aria-label="X / Twitter" class="social-icon"><i class="fa-brands fa-x-twitter"></i></a>
+                    <a href="mailto:alex.mercer.ai@example.com" aria-label="Email" class="social-icon"><i class="fa-solid fa-envelope"></i></a>
+                </div>
+
+                <!-- Stats Bar -->
+                <div class="stats-grid">
+                    <div class="stat-card">
+                        <span class="stat-number" data-target="24">0</span><span class="stat-plus">+</span>
+                        <span class="stat-label">AI Models Deployed</span>
+                    </div>
+                    <div class="stat-card">
+                        <span class="stat-number" data-target="5">0</span><span class="stat-plus">+ Years</span>
+                        <span class="stat-label">Engineering Experience</span>
+                    </div>
+                    <div class="stat-card">
+                        <span class="stat-number" data-target="150">0</span><span class="stat-plus">K+</span>
+                        <span class="stat-label">Lines of Open Source Code</span>
+                    </div>
+                    <div class="stat-card">
+                        <span class="stat-number" data-target="99">0</span><span class="stat-plus">.9%</span>
+                        <span class="stat-label">Pipeline Reliability Uptime</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Biography / Mindset Section -->
+        <section id="about" class="section-container">
+            <div class="section-header">
+                <span class="section-tag"><i class="fa-solid fa-user-astronaut"></i> Biography & Mindset</span>
+                <h2 class="section-title">Architecting Intelligence & Web Systems</h2>
+                <p class="section-subtitle">Bridging theoretical machine learning research with practical, scalable full-stack engineering.</p>
+            </div>
+
+            <div class="bio-wrapper">
+                <div class="bio-tabs-header">
+                    <button class="bio-tab active" data-tab="about-me">
+                        <i class="fa-solid fa-user"></i> About Me
+                    </button>
+                    <button class="bio-tab" data-tab="philosophy">
+                        <i class="fa-solid fa-lightbulb"></i> Core Philosophy
+                    </button>
+                    <button class="bio-tab" data-tab="ai-vision">
+                        <i class="fa-solid fa-eye"></i> AI & Tech Vision
+                    </button>
+                </div>
+
+                <div class="bio-tab-content active" id="about-me">
+                    <div class="bio-grid">
+                        <div class="bio-text">
+                            <h3>Pioneering the Next Generation of Autonomous Systems</h3>
+                            <p>
+                                I am an AI Engineer and Software Architect dedicated to crafting intelligent systems that amplify human potential. My journey began with pure full-stack web development, mastering the nuances of browser engines, responsive UI systems, and backend concurrency.
+                            </p>
+                            <p>
+                                Over the past five years, my focus expanded into deep learning, natural language processing, and multi-agent coordination frameworks. I hold a deep belief that software should not only be computationally fast and mathematically robust, but also visually breathtaking and intuitively seamless.
+                            </p>
+                            <div class="bio-highlights">
+                                <div class="bio-item">
+                                    <i class="fa-solid fa-check-circle"></i>
+                                    <span>Specialized in Transformer architectures, RAG systems, & LLM Fine-Tuning.</span>
+                                </div>
+                                <div class="bio-item">
+                                    <i class="fa-solid fa-check-circle"></i>
+                                    <span>Proven track record of building production web apps using pure JS & modern stacks.</span>
+                                </div>
+                                <div class="bio-item">
+                                    <i class="fa-solid fa-check-circle"></i>
+                                    <span>Advocate for ethical AI, model interpretability, and open-science collaboration.</span>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="bio-card-visual">
+                            <div class="glass-card profile-card">
+                                <div class="avatar-container">
+                                    <div class="avatar-ring"></div>
+                                    <div class="avatar-placeholder">
+                                        <i class="fa-solid fa-robot"></i>
+                                    </div>
+                                </div>
+                                <h4>Alex Mercer</h4>
+                                <p class="profile-role">Lead AI Engineer</p>
+                                <div class="profile-tags">
+                                    <span class="tag">PyTorch</span>
+                                    <span class="tag">Vanilla JS</span>
+                                    <span class="tag">LLMs</span>
+                                    <span class="tag">Distributed Systems</span>
+                                </div>
+                                <div class="location-badge">
+                                    <i class="fa-solid fa-location-dot"></i> Global / Remote
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="bio-tab-content" id="philosophy">
+                    <div class="philosophy-grid">
+                        <div class="philosophy-card">
+                            <div class="card-icon"><i class="fa-solid fa-bolt"></i></div>
+                            <h4>Performance Without Compromise</h4>
+                            <p>Whether optimizing C++ CUDA kernels or writing lightweight zero-dependency JavaScript animations, efficiency is a core feature, not an afterthought.</p>
+                        </div>
+                        <div class="philosophy-card">
+                            <div class="card-icon"><i class="fa-solid fa-cubes"></i></div>
+                            <h4>Modular & Clean Architecture</h4>
+                            <p>Building maintainable software starts with clear separation of concerns, strict interfaces, and self-documenting codebases that scale effortlessly.</p>
+                        </div>
+                        <div class="philosophy-card">
+                            <div class="card-icon"><i class="fa-solid fa-shield-halved"></i></div>
+                            <h4>Human-Centric & Ethical AI</h4>
+                            <p>Designing AI solutions prioritizing user privacy, bias mitigation, transparency, and safety mechanisms from day one.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="bio-tab-content" id="ai-vision">
+                    <div class="vision-box">
+                        <i class="fa-solid fa-quote-left quote-icon"></i>
+                        <p class="vision-quote">
+                            "The ultimate goal of artificial intelligence is not to replace human decision-making, but to create symbiotic digital partners that synthesize knowledge at scale and empower human creativity."
+                        </p>
+                        <div class="vision-points">
+                            <div class="v-point">
+                                <h5><i class="fa-solid fa-network-wired"></i> Autonomous Swarm Intelligence</h5>
+                                <p>Moving beyond single prompt-response LLMs toward collaborative networks of specialized agents executing multi-step complex reasoning.</p>
+                            </div>
+                            <div class="v-point">
+                                <h5><i class="fa-solid fa-microchip"></i> Edge AI & Low-Latency Execution</h5>
+                                <p>Bringing powerful neural inference directly to client browsers and edge devices without sacrificing privacy or speed.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Programming Skills Section -->
+        <section id="skills" class="section-container">
+            <div class="section-header">
+                <span class="section-tag"><i class="fa-solid fa-laptop-code"></i> Technical Toolkit</span>
+                <h2 class="section-title">Programming & Engineering Skills</h2>
+                <p class="section-subtitle">A comprehensive breakdown of technical proficiencies across artificial intelligence, full-stack web, systems, and MLOps.</p>
+            </div>
+
+            <div class="skills-control-bar">
+                <div class="skills-filter-buttons">
+                    <button class="skills-btn active" data-filter="all">All Skills</button>
+                    <button class="skills-btn" data-filter="ai">AI / ML & Data Science</button>
+                    <button class="skills-btn" data-filter="web">Full-Stack Web</button>
+                    <button class="skills-btn" data-filter="systems">Systems & MLOps</button>
+                </div>
+                <div class="skills-search-wrapper">
+                    <i class="fa-solid fa-magnifying-glass search-icon"></i>
+                    <input type="text" id="skills-search" placeholder="Search skill (e.g. PyTorch, JS, Docker)...">
+                </div>
+            </div>
+
+            <div class="skills-grid" id="skills-grid">
+                <!-- Skill Item 1 -->
+                <div class="skill-card" data-category="ai">
+                    <div class="skill-head">
+                        <div class="skill-icon-wrapper ai-icon"><i class="fa-solid fa-brain"></i></div>
+                        <div class="skill-info">
+                            <h4>PyTorch & Deep Learning</h4>
+                            <span class="skill-cat">AI / ML</span>
+                        </div>
+                        <span class="skill-percent">95%</span>
+                    </div>
+                    <div class="progress-bar-bg"><div class="progress-bar-fill" style="width: 95%;"></div></div>
+                    <p class="skill-desc">Custom neural architectures, Transformer fine-tuning, LoRA/QLoRA, PyTorch Lightning.</p>
+                </div>
+
+                <!-- Skill Item 2 -->
+                <div class="skill-card" data-category="web">
+                    <div class="skill-head">
+                        <div class="skill-icon-wrapper web-icon"><i class="fa-brands fa-js"></i></div>
+                        <div class="skill-info">
+                            <h4>Vanilla JavaScript (ES6+)</h4>
+                            <span class="skill-cat">Full-Stack Web</span>
+                        </div>
+                        <span class="skill-percent">98%</span>
+                    </div>
+                    <div class="progress-bar-bg"><div class="progress-bar-fill" style="width: 98%;"></div></div>
+                    <p class="skill-desc">DOM manipulation, HTML5 Canvas, WebGL, Async/Promises, Web Workers, Event-driven architecture.</p>
+                </div>
+
+                <!-- Skill Item 3 -->
+                <div class="skill-card" data-category="web">
+                    <div class="skill-head">
+                        <div class="skill-icon-wrapper web-icon"><i class="fa-brands fa-html5"></i></div>
+                        <div class="skill-info">
+                            <h4>HTML5 & CSS3 Design System</h4>
+                            <span class="skill-cat">Full-Stack Web</span>
+                        </div>
+                        <span class="skill-percent">96%</span>
+                    </div>
+                    <div class="progress-bar-bg"><div class="progress-bar-fill" style="width: 96%;"></div></div>
+                    <p class="skill-desc">Responsive layouts, Flexbox/Grid, CSS Custom Variables, Keyframe animations, Glassmorphism.</p>
+                </div>
+
+                <!-- Skill Item 4 -->
+                <div class="skill-card" data-category="ai">
+                    <div class="skill-head">
+                        <div class="skill-icon-wrapper ai-icon"><i class="fa-brands fa-python"></i></div>
+                        <div class="skill-info">
+                            <h4>Python Core & Scientific Stack</h4>
+                            <span class="skill-cat">AI / ML</span>
+                        </div>
+                        <span class="skill-percent">96%</span>
+                    </div>
+                    <div class="progress-bar-bg"><div class="progress-bar-fill" style="width: 96%;"></div></div>
+                    <p class="skill-desc">NumPy, Pandas, SciPy, Asyncio, FastAPIs, HuggingFace Transformers, LangChain.</p>
+                </div>
+
+                <!-- Skill Item 5 -->
+                <div class="skill-card" data-category="ai">
+                    <div class="skill-head">
+                        <div class="skill-icon-wrapper ai-icon"><i class="fa-solid fa-robot"></i></div>
+                        <div class="skill-info">
+                            <h4>LLM Agent Orchestration & RAG</h4>
+                            <span class="skill-cat">AI / ML</span>
+                        </div>
+                        <span class="skill-percent">92%</span>
+                    </div>
+                    <div class="progress-bar-bg"><div class="progress-bar-fill" style="width: 92%;"></div></div>
+                    <p class="skill-desc">Vector Databases (FAISS, Pinecone), Multi-agent workflows, Prompt Engineering, Semantic Chunking.</p>
+                </div>
+
+                <!-- Skill Item 6 -->
+                <div class="skill-card" data-category="systems">
+                    <div class="skill-head">
+                        <div class="skill-icon-wrapper sys-icon"><i class="fa-brands fa-docker"></i></div>
+                        <div class="skill-info">
+                            <h4>Docker & Containerization</h4>
+                            <span class="skill-cat">Systems & MLOps</span>
+                        </div>
+                        <span class="skill-percent">90%</span>
+                    </div>
+                    <div class="progress-bar-bg"><div class="progress-bar-fill" style="width: 90%;"></div></div>
+                    <p class="skill-desc">Multi-stage Docker builds, Compose orchestration, GPU acceleration forwarding, isolated runtimes.</p>
+                </div>
+
+                <!-- Skill Item 7 -->
+                <div class="skill-card" data-category="systems">
+                    <div class="skill-head">
+                        <div class="skill-icon-wrapper sys-icon"><i class="fa-solid fa-cloud"></i></div>
+                        <div class="skill-info">
+                            <h4>Cloud Infrastructure & Vercel MLOps</h4>
+                            <span class="skill-cat">Systems & MLOps</span>
+                        </div>
+                        <span class="skill-percent">88%</span>
+                    </div>
+                    <div class="progress-bar-bg"><div class="progress-bar-fill" style="width: 88%;"></div></div>
+                    <p class="skill-desc">Vercel Edge Functions, AWS Lambda/S3, CI/CD pipelines, Serverless REST/gRPC endpoints.</p>
+                </div>
+
+                <!-- Skill Item 8 -->
+                <div class="skill-card" data-category="web">
+                    <div class="skill-head">
+                        <div class="skill-icon-wrapper web-icon"><i class="fa-brands fa-node-js"></i></div>
+                        <div class="skill-info">
+                            <h4>Node.js & Backend Systems</h4>
+                            <span class="skill-cat">Full-Stack Web</span>
+                        </div>
+                        <span class="skill-percent">91%</span>
+                    </div>
+                    <div class="progress-bar-bg"><div class="progress-bar-fill" style="width: 91%;"></div></div>
+                    <p class="skill-desc">Express, WebSockets, RESTful API design, database ORMs, microservices architecture.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Featured Projects Section -->
+        <section id="projects" class="section-container">
+            <div class="section-header">
+                <span class="section-tag"><i class="fa-solid fa-folder-open"></i> Portfolio Showcase</span>
+                <h2 class="section-title">Featured AI & Web Engineering Projects</h2>
+                <p class="section-subtitle">Real-world applications combining cutting-edge artificial intelligence models with fast, accessible web interfaces.</p>
+            </div>
+
+            <div class="projects-grid">
+                <!-- Project 1 -->
+                <div class="project-card">
+                    <div class="project-banner">
+                        <div class="project-glow"></div>
+                        <i class="fa-solid fa-network-wired project-banner-icon"></i>
+                        <span class="project-badge">Featured AI Engine</span>
+                    </div>
+                    <div class="project-body">
+                        <h3 class="project-title">NeuroAgent OS</h3>
+                        <p class="project-desc">
+                            An autonomous multi-agent orchestration framework that dynamically decomposes complex software development goals into sequential sub-tasks executed by specialized neural agents.
+                        </p>
+                        <div class="project-tags">
+                            <span>Python</span>
+                            <span>PyTorch</span>
+                            <span>LLM Agents</span>
+                            <span>WebSockets</span>
+                            <span>JS Canvas UI</span>
+                        </div>
+                        <div class="project-actions">
+                            <button class="btn-project-demo" onclick="openProjectModal('neuroagent')">
+                                <i class="fa-solid fa-circle-info"></i> Architecture Preview
+                            </button>
+                            <a href="https://github.com" target="_blank" class="project-link" aria-label="GitHub Repo"><i class="fa-brands fa-github"></i> Source</a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Project 2 -->
+                <div class="project-card">
+                    <div class="project-banner banner-vision">
+                        <div class="project-glow"></div>
+                        <i class="fa-solid fa-eye project-banner-icon"></i>
+                        <span class="project-badge">Computer Vision</span>
+                    </div>
+                    <div class="project-body">
+                        <h3 class="project-title">VisionPulse AI</h3>
+                        <p class="project-desc">
+                            Ultra-low-latency real-time video analytics pipeline utilizing WebAssembly and edge tensor acceleration to detect objects and semantic segmentation inside the web browser.
+                        </p>
+                        <div class="project-tags">
+                            <span>Vanilla JS</span>
+                            <span>WebAssembly</span>
+                            <span>YOLO / ONNX</span>
+                            <span>HTML5 Canvas</span>
+                        </div>
+                        <div class="project-actions">
+                            <button class="btn-project-demo" onclick="openProjectModal('visionpulse')">
+                                <i class="fa-solid fa-circle-info"></i> Architecture Preview
+                            </button>
+                            <a href="https://github.com" target="_blank" class="project-link" aria-label="GitHub Repo"><i class="fa-brands fa-github"></i> Source</a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Project 3 -->
+                <div class="project-card">
+                    <div class="project-banner banner-rag">
+                        <div class="project-glow"></div>
+                        <i class="fa-solid fa-database project-banner-icon"></i>
+                        <span class="project-badge">RAG & Vector Search</span>
+                    </div>
+                    <div class="project-body">
+                        <h3 class="project-title">CognitiveQuery RAG</h3>
+                        <p class="project-desc">
+                            High-throughput RAG search engine featuring hierarchical vector embeddings, hybrid dense-sparse retrieval, and real-time streaming response generation.
+                        </p>
+                        <div class="project-tags">
+                            <span>FastAPI</span>
+                            <span>Vector DB</span>
+                            <span>HuggingFace</span>
+                            <span>Vanilla JS UI</span>
+                        </div>
+                        <div class="project-actions">
+                            <button class="btn-project-demo" onclick="openProjectModal('cognitivequery')">
+                                <i class="fa-solid fa-circle-info"></i> Architecture Preview
+                            </button>
+                            <a href="https://github.com" target="_blank" class="project-link" aria-label="GitHub Repo"><i class="fa-brands fa-github"></i> Source</a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Project 4 -->
+                <div class="project-card">
+                    <div class="project-banner banner-canvas">
+                        <div class="project-glow"></div>
+                        <i class="fa-solid fa-microchip project-banner-icon"></i>
+                        <span class="project-badge">Interactive Web Tool</span>
+                    </div>
+                    <div class="project-body">
+                        <h3 class="project-title">TensorCanvas Studio</h3>
+                        <p class="project-desc">
+                            In-browser neural network training visualizer built entirely with pure HTML5 Canvas and zero third-party graph dependencies. Features live weight backpropagation visuals.
+                        </p>
+                        <div class="project-tags">
+                            <span>HTML5 Canvas</span>
+                            <span>Pure JavaScript</span>
+                            <span>CSS Math</span>
+                            <span>Matrix Alg</span>
+                        </div>
+                        <div class="project-actions">
+                            <a href="#playground" class="btn-project-demo">
+                                <i class="fa-solid fa-play"></i> Try Interactive Demo
+                            </a>
+                            <a href="https://github.com" target="_blank" class="project-link" aria-label="GitHub Repo"><i class="fa-brands fa-github"></i> Source</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Career Vision & Roadmap Section -->
+        <section id="roadmap" class="section-container">
+            <div class="section-header">
+                <span class="section-tag"><i class="fa-solid fa-compass"></i> Career Vision & Roadmap</span>
+                <h2 class="section-title">Strategic Goals in AI & Technology</h2>
+                <p class="section-subtitle">My trajectory for shaping the future of autonomous systems and engineering leadership.</p>
+            </div>
+
+            <div class="roadmap-timeline">
+                <!-- Milestone 1 -->
+                <div class="roadmap-item">
+                    <div class="roadmap-marker"><i class="fa-solid fa-flag-checkered"></i></div>
+                    <div class="roadmap-content glass-card">
+                        <div class="roadmap-header">
+                            <span class="roadmap-phase">Phase 1 • Near Term (Present - 1 Year)</span>
+                            <h3 class="roadmap-heading">Mastering Autonomous LLM Agents & Scalable Infrastructure</h3>
+                        </div>
+                        <p class="roadmap-text">
+                            Deepening specialization in agentic AI frameworks, test-driven self-correcting neural loops, and low-latency inference orchestration. Deploying high-impact open-source tools for developers.
+                        </p>
+                        <div class="roadmap-bullets">
+                            <span><i class="fa-solid fa-angle-right"></i> Author open-source agent orchestration benchmarks.</span>
+                            <span><i class="fa-solid fa-angle-right"></i> Deploy multi-modal web apps using lightweight zero-framework frontend architectures.</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Milestone 2 -->
+                <div class="roadmap-item">
+                    <div class="roadmap-marker marker-mid"><i class="fa-solid fa-rocket"></i></div>
+                    <div class="roadmap-content glass-card">
+                        <div class="roadmap-header">
+                            <span class="roadmap-phase phase-mid">Phase 2 • Mid Term (2 - 4 Years)</span>
+                            <h3 class="roadmap-heading">Leading AI Systems Engineering & Model Research</h3>
+                        </div>
+                        <p class="roadmap-text">
+                            Lead engineering teams in building enterprise-grade foundation model systems, bridging research labs with user-facing products. Focus on model alignment, safety, and energy-efficient neural hardware utilization.
+                        </p>
+                        <div class="roadmap-bullets">
+                            <span><i class="fa-solid fa-angle-right"></i> Architect high-throughput distributed training/inference clusters.</span>
+                            <span><i class="fa-solid fa-angle-right"></i> Publish peer-reviewed research on agent reasoning efficiency.</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Milestone 3 -->
+                <div class="roadmap-item">
+                    <div class="roadmap-marker marker-long"><i class="fa-solid fa-crown"></i></div>
+                    <div class="roadmap-content glass-card">
+                        <div class="roadmap-header">
+                            <span class="roadmap-phase phase-long">Phase 3 • Long Term (5+ Years)</span>
+                            <h3 class="roadmap-heading">Pioneering Generalist AI & Technological Innovation</h3>
+                        </div>
+                        <p class="roadmap-text">
+                            Serve as a Chief AI Architect or Founder building reliable, ethical, and transformational generalist AI systems that solve fundamental global engineering, scientific, and human productivity challenges.
+                        </p>
+                        <div class="roadmap-bullets">
+                            <span><i class="fa-solid fa-angle-right"></i> Drive industry standards for ethical AI autonomy and transparent governance.</span>
+                            <span><i class="fa-solid fa-angle-right"></i> Mentor the next decade of AI researchers and full-stack software engineers.</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Interactive AI Playground Demo -->
+        <section id="playground" class="section-container">
+            <div class="section-header">
+                <span class="section-tag"><i class="fa-solid fa-flask"></i> Interactive AI Showcase</span>
+                <h2 class="section-title">In-Browser Neural Activation Visualizer</h2>
+                <p class="section-subtitle">An interactive micro-app built with pure JavaScript & HTML5 Canvas to demonstrate real-time mathematical activation functions and neural weights.</p>
+            </div>
+
+            <div class="playground-box glass-card">
+                <div class="playground-controls">
+                    <div class="control-group">
+                        <label for="act-function"><i class="fa-solid fa-function"></i> Activation Function:</label>
+                        <select id="act-function" class="pg-select">
+                            <option value="relu">ReLU (Rectified Linear)</option>
+                            <option value="sigmoid">Sigmoid (Logistic)</option>
+                            <option value="tanh">Tanh (Hyperbolic Tangent)</option>
+                            <option value="gelu" selected>GELU (Gaussian Error Linear Unit)</option>
+                        </select>
+                    </div>
+
+                    <div class="control-group">
+                        <label for="weight-slider"><i class="fa-solid fa-sliders"></i> Weight (W): <span id="weight-val">1.50</span></label>
+                        <input type="range" id="weight-slider" min="-3" max="3" step="0.1" value="1.5">
+                    </div>
+
+                    <div class="control-group">
+                        <label for="bias-slider"><i class="fa-solid fa-sliders"></i> Bias (b): <span id="bias-val">0.00</span></label>
+                        <input type="range" id="bias-slider" min="-2" max="2" step="0.1" value="0.0">
+                    </div>
+
+                    <div class="control-group">
+                        <button id="btn-animate-pulse" class="btn btn-accent btn-sm">
+                            <i class="fa-solid fa-play"></i> Pulse Signal Input
+                        </button>
+                    </div>
+                </div>
+
+                <div class="playground-visualizer">
+                    <div class="canvas-wrapper">
+                        <canvas id="activation-canvas" width="600" height="280"></canvas>
+                    </div>
+                    <div class="playground-output">
+                        <div class="output-row">
+                            <span class="out-label">Formula:</span>
+                            <code id="formula-display" class="out-code">f(x) = GELU(1.50 • x + 0.00)</code>
+                        </div>
+                        <div class="output-row">
+                            <span class="out-label">Sample Output f(1.0):</span>
+                            <span id="sample-output-val" class="out-val text-gradient">1.261</span>
+                        </div>
+                        <div class="output-row">
+                            <span class="out-label">Gradient at x=1.0:</span>
+                            <span id="sample-grad-val" class="out-val">1.082</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section id="contact" class="section-container">
+            <div class="section-header">
+                <span class="section-tag"><i class="fa-solid fa-paper-plane"></i> Get In Touch</span>
+                <h2 class="section-title">Let's Connect & Collaborate</h2>
+                <p class="section-subtitle">Interested in collaborating on AI research, full-stack projects, or exploring career opportunities? Reach out!</p>
+            </div>
+
+            <div class="contact-grid">
+                <div class="contact-info-card glass-card">
+                    <h3>Contact Details</h3>
+                    <p>Feel free to contact me directly via email or reach out through social platforms.</p>
+                    
+                    <div class="contact-detail-list">
+                        <div class="contact-item">
+                            <div class="c-icon"><i class="fa-solid fa-envelope"></i></div>
+                            <div>
+                                <span class="c-label">Direct Email</span>
+                                <a href="mailto:alex.mercer.ai@example.com" class="c-val">alex.mercer.ai@example.com</a>
+                            </div>
+                        </div>
+
+                        <div class="contact-item">
+                            <div class="c-icon"><i class="fa-solid fa-location-dot"></i></div>
+                            <div>
+                                <span class="c-label">Location</span>
+                                <span class="c-val">San Francisco, CA / Remote Worldwide</span>
+                            </div>
+                        </div>
+
+                        <div class="contact-item">
+                            <div class="c-icon"><i class="fa-solid fa-shield-cat"></i></div>
+                            <div>
+                                <span class="c-label">PGP Key</span>
+                                <span class="c-val code-font">4F92 B71C 8820 90AE</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="resume-download-box">
+                        <button class="btn btn-secondary btn-full" id="btn-download-resume">
+                            <i class="fa-solid fa-file-arrow-down"></i> Download Resume / CV (PDF)
+                        </button>
+                    </div>
+                </div>
+
+                <div class="contact-form-card glass-card">
+                    <form id="contact-form" onsubmit="handleFormSubmit(event)">
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="name">Your Name *</label>
+                                <input type="text" id="name" required placeholder="e.g. Sarah Jenkins">
+                            </div>
+                            <div class="form-group">
+                                <label for="email">Your Email *</label>
+                                <input type="email" id="email" required placeholder="e.g. sarah@company.com">
+                            </div>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="subject">Subject *</label>
+                            <input type="text" id="subject" required placeholder="e.g. AI Engineering Collaboration Opportunity">
+                        </div>
+
+                        <div class="form-group">
+                            <label for="message">Message *</label>
+                            <textarea id="message" rows="5" required placeholder="Tell me about your project, team, or inquiry..."></textarea>
+                        </div>
+
+                        <button type="submit" class="btn btn-primary btn-full">
+                            <span>Send Message</span>
+                            <i class="fa-solid fa-paper-plane"></i>
+                        </button>
+                    </form>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-container">
+            <div class="footer-brand">
+                <span class="brand-code">&lt;</span><span class="brand-name">Alex.AI</span><span class="brand-code">/&gt;</span>
+                <p>Engineered with Pure HTML5, CSS3, and Vanilla JavaScript. Live on Vercel.</p>
+            </div>
+            
+            <div class="footer-copy">
+                &copy; 2026 Alex Mercer. Built for the future of artificial intelligence.
+            </div>
+
+            <a href="#hero" class="back-to-top" aria-label="Back to top">
+                <i class="fa-solid fa-arrow-up"></i>
+            </a>
+        </div>
+    </footer>
+
+    <!-- Project Architecture Modal -->
+    <div id="project-modal" class="modal-backdrop">
+        <div class="modal-box glass-card">
+            <button class="modal-close" onclick="closeProjectModal()"><i class="fa-solid fa-xmark"></i></button>
+            <div id="modal-content">
+                <!-- Injected via JavaScript -->
+            </div>
+        </div>
+    </div>
+
+    <!-- Notification Toast -->
+    <div id="toast-notification" class="toast">
+        <i class="fa-solid fa-circle-check"></i>
+        <span id="toast-msg">Message sent successfully!</span>
+    </div>
+
+    <!-- Main JavaScript File -->
+    <script src="script.js"></script>
+</body>
+</html>

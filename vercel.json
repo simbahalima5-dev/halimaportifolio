@@ -1,0 +1,11 @@
+{
+  "version": 2,
+  "name": "alex-mercer-ai-portfolio",
+  "cleanUrls": true,
+  "routes": [
+    {
+      "src": "/(.*)",
+      "dest": "/$1"
+    }
+  ]
+}
