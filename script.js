@@ -1,5 +1,5 @@
 /* ==========================================================================
-   ALEX MERCER - PERSONAL AI PORTFOLIO JAVASCRIPT
+   HALIMA SIMBA - PERSONAL PORTFOLIO JAVASCRIPT
    Pure Vanilla JS (ES6+) - Canvas Physics, Interactive Visualizers, Smooth UI
    ========================================================================== */
 
@@ -125,10 +125,10 @@ function initTypewriter() {
     if (!target) return;
 
     const phrases = [
-        "Autonomous AI Swarms",
-        "Deep Learning Models",
-        "High-Throughput Web Engines",
-        "Ethical Neural Architectures"
+        "Intelligent AI Solutions",
+        "Web & Software Development",
+        "Cybersecurity & Programming",
+        "BIT Studies at IFM Tanzania"
     ];
 
     let phraseIndex = 0;
@@ -330,40 +330,40 @@ function initSkillsFilter() {
    ========================================== */
 const projectData = {
     neuroagent: {
-        title: "NeuroAgent OS Architecture",
-        badge: "Autonomous AI Orchestrator",
-        desc: "NeuroAgent OS employs a centralized Planner Agent that decomposes high-level prompt requirements into a Directed Acyclic Graph (DAG) of micro-tasks. Specialized sub-agents execute tasks in parallel while communicating over high-speed WebSocket channels.",
+        title: "Personal Portfolio Website",
+        badge: "Web Development & Design",
+        desc: "A modern, dynamic personal portfolio website engineered to showcase skills, academic achievements, projects, and career goals with interactive visualizers and responsive glassmorphism design.",
         features: [
-            "Hierarchical Multi-Agent Task Scheduler",
-            "Self-Correcting Code Generation Loop",
-            "Real-time WebSocket telemetry visualizer",
-            "Local Model Fallback & Cost Optimization"
+            "Responsive layout with dark theme & neon accents",
+            "Interactive neural network canvas background physics",
+            "In-browser neural activation visualizer micro-app",
+            "Optimized semantic HTML structure & clean JavaScript"
         ],
-        techStack: ["Python 3.11", "PyTorch", "FastAPI", "WebSockets", "Vanilla JS Canvas"]
+        techStack: ["HTML", "CSS", "JavaScript", "Git & GitHub"]
     },
     visionpulse: {
-        title: "VisionPulse AI Edge Pipeline",
-        badge: "Computer Vision & Edge Computing",
-        desc: "VisionPulse compiles lightweight YOLOv8 models into WebAssembly ONNX runtimes running inside client browser threads via Web Workers. Frames are captured directly from navigator.mediaDevices and processed at 60 FPS.",
+        title: "Smart Attendance System",
+        badge: "AI & Software Application",
+        desc: "An intelligent automated attendance management system designed to streamline attendance recording, student identification, and reporting using software engineering and data management tools.",
         features: [
-            "Zero-latency client-side frame processing",
-            "WebWorker thread isolation for 60fps rendering",
-            "HTML5 Bounding Box Overlay Engine",
-            "Custom WASM memory allocation wrappers"
+            "Automated student attendance tracking & log generation",
+            "Secure administrative panel and user interface",
+            "Efficient backend database record management",
+            "Designed for scalable academic & institutional deployment"
         ],
-        techStack: ["Vanilla JS", "WebAssembly", "ONNX Runtime", "Web Workers", "HTML5 Video"]
+        techStack: ["Python", "PHP", "HTML", "CSS", "JavaScript"]
     },
     cognitivequery: {
-        title: "CognitiveQuery RAG Architecture",
-        badge: "High-Throughput Vector Engine",
-        desc: "CognitiveQuery leverages hybrid search combining BM25 keyword matching with dense HNSW vector index lookups. It utilizes semantic text chunking with dynamic overlap to provide fast, context-rich prompt augmentations.",
+        title: "Academic Programming Projects",
+        badge: "Software & Algorithm Solutions",
+        desc: "A comprehensive collection of software applications, algorithms, and practical projects developed during Bachelor of Science in IT studies at the Institute of Finance Management (IFM), Tanzania.",
         features: [
-            "Hybrid Sparse-Dense Retrieval pipeline",
-            "Streaming Token Response rendering",
-            "Document AST parser for PDF/Markdown",
-            "Sub-50ms vector query latency"
+            "Core algorithm implementations and memory management in C",
+            "Full-stack web applications developed with PHP, HTML, CSS & JS",
+            "Automation scripts and data utilities written in Python",
+            "Version control and collaborative repository management on GitHub"
         ],
-        techStack: ["Python", "FastAPI", "FAISS", "HuggingFace", "Vanilla JS EventSource"]
+        techStack: ["C Programming", "Python", "PHP", "JavaScript", "Git & GitHub"]
     }
 };
 
